@@ -1,0 +1,2765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Hire Subhajit Biswas — Website Project Estimator & Booking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --ink: #0f172a;
+      --ink-secondary: #475569;
+      --ink-muted: #64748b;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --primary-border: #bfdbfe;
+      --success: #059669;
+      --success-soft: #ecfdf5;
+      --danger: #dc2626;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-sm: 0 4px 12px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 12px 32px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 24px 48px rgba(15, 23, 42, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", "Hind Siliguri", "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 92px;
+    }
+
+    h1, h2, h3, h4, .brand-name {
+      font-family: "Plus Jakarta Sans", "Hind Siliguri", "Noto Sans Devanagari", sans-serif;
+      letter-spacing: -0.015em;
+    }
+
+    button, input, textarea, select {
+      font-family: inherit;
+      outline: none;
+    }
+
+    /* Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-logo {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--ink);
+      color: #ffffff;
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--ink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-tag {
+      font-size: 11px;
+      color: var(--ink-muted);
+      display: block;
+      margin-top: -2px;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .pill-toggle {
+      display: inline-flex;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 2px;
+    }
+
+    .pill-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-secondary);
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 5px 8px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .pill-btn.active {
+      background: var(--surface);
+      color: var(--ink);
+      box-shadow: var(--shadow-xs);
+    }
+
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      height: 33px;
+      padding: 0 10px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .nav-btn:hover {
+      border-color: var(--border-strong);
+      background: var(--surface-subtle);
+    }
+
+    .nav-btn.dark {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #ffffff;
+    }
+
+    .nav-btn.dark:hover {
+      background: #1e293b;
+    }
+
+    .hide-xs {
+      display: none;
+    }
+
+    @media (min-width: 640px) {
+      .hide-xs {
+        display: inline;
+      }
+    }
+
+    .badge-count {
+      background: var(--primary);
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 999px;
+    }
+
+    /* Hero Header */
+    .hero {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 26px 16px 16px;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--success-soft);
+      color: var(--success);
+      border: 1px solid #a7f3d0;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .avail-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--success);
+      flex-shrink: 0;
+    }
+
+    .hero h1 {
+      font-size: clamp(24px, 4vw, 34px);
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+
+    .hero p {
+      color: var(--ink-secondary);
+      font-size: 14px;
+      margin-top: 8px;
+      max-width: 660px;
+    }
+
+    .preset-bar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+
+    .preset-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    .preset-chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      font-size: 12px;
+      font-weight: 500;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .preset-chip:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    /* Main Grid */
+    .workspace {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 10px 16px 32px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (min-width: 992px) {
+      body {
+        padding-bottom: 24px;
+      }
+      .workspace {
+        grid-template-columns: minmax(0, 1.55fr) minmax(350px, 0.95fr);
+        gap: 28px;
+      }
+    }
+
+    /* Step Cards */
+    .builder-col {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .step-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .step-title-group {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .step-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .step-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .step-desc {
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    /* Selectable Cards Grid */
+    .option-grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 600px) {
+      .option-grid-2 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .option-grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .option-grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .select-card {
+      position: relative;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 15px;
+      background: var(--surface);
+      cursor: pointer;
+      transition: all 0.18s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      text-align: left;
+      width: 100%;
+    }
+
+    .select-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .select-card.selected {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+    }
+
+    .card-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .card-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--surface-subtle);
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: all 0.18s ease;
+    }
+
+    .select-card.selected .card-icon {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .check-indicator {
+      width: 20px;
+      height: 20px;
+      border-radius: 6px;
+      border: 1.5px solid var(--border-strong);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: transparent;
+      background: var(--surface);
+      transition: all 0.15s ease;
+      flex-shrink: 0;
+    }
+
+    .select-card.radio-card .check-indicator {
+      border-radius: 50%;
+    }
+
+    .select-card.selected .check-indicator {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .card-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .card-sub {
+      font-size: 12px;
+      color: var(--ink-secondary);
+      line-height: 1.45;
+    }
+
+    .card-meta {
+      margin-top: auto;
+      padding-top: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .card-days {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+
+    /* Range Slider Box */
+    .slider-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+
+    .slider-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .slider-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .slider-value-pill {
+      background: var(--ink);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 6px;
+      background: var(--border);
+      border-radius: 99px;
+      cursor: pointer;
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--primary);
+      border: 3px solid #ffffff;
+      box-shadow: 0 2px 8px rgba(37, 99, 235, 0.4);
+      cursor: pointer;
+    }
+
+    .slider-ticks {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      color: var(--ink-muted);
+      margin-top: 8px;
+    }
+
+    /* Form Controls */
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 600px) {
+      .form-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .form-full {
+        grid-column: 1 / -1;
+      }
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+    }
+
+    .text-input, .textarea-input {
+      width: 100%;
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 13px;
+      color: var(--ink);
+      background: var(--surface);
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .text-input:focus, .textarea-input:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+    }
+
+    .textarea-input {
+      resize: vertical;
+      min-height: 76px;
+    }
+
+    /* Included Perks Note */
+    .perks-box {
+      margin-top: 14px;
+      padding: 12px 14px;
+      background: var(--success-soft);
+      border: 1px solid #a7f3d0;
+      border-radius: 10px;
+      font-size: 12px;
+      color: #065f46;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .perk-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-weight: 600;
+    }
+
+    /* Sticky Summary Panel */
+    .summary-col {
+      position: sticky;
+      top: 76px;
+    }
+
+    .summary-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+
+    .summary-top {
+      background: var(--ink);
+      color: #ffffff;
+      padding: 20px;
+    }
+
+    .summary-eyebrow {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #94a3b8;
+    }
+
+    .live-dot {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #34d399;
+    }
+
+    .live-dot::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #34d399;
+    }
+
+    .total-display {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 34px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-top: 8px;
+      line-height: 1.1;
+    }
+
+    .total-sub {
+      font-size: 12px;
+      color: #cbd5e1;
+      margin-top: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .summary-body {
+      padding: 18px 20px 20px;
+    }
+
+    .line-items {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+      max-height: 220px;
+      overflow-y: auto;
+    }
+
+    .line-item {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+    }
+
+    .line-name {
+      color: var(--ink-secondary);
+    }
+
+    .line-name strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .line-price {
+      font-weight: 600;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .line-price.discount {
+      color: var(--success);
+    }
+
+    /* Promo Code Box */
+    .promo-row {
+      display: flex;
+      gap: 8px;
+      margin: 14px 0;
+    }
+
+    .promo-input {
+      flex: 1;
+      border: 1px solid var(--border-strong);
+      border-radius: 9px;
+      padding: 8px 11px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .promo-btn {
+      border: 1px solid var(--border-strong);
+      background: var(--surface-subtle);
+      color: var(--ink);
+      border-radius: 9px;
+      padding: 0 14px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .promo-btn:hover {
+      background: var(--border);
+    }
+
+    .promo-msg {
+      font-size: 11px;
+      margin-top: -8px;
+      margin-bottom: 12px;
+      font-weight: 500;
+    }
+
+    .promo-msg.ok { color: var(--success); }
+    .promo-msg.err { color: var(--danger); }
+
+    /* Milestones Box */
+    .milestone-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 16px;
+    }
+
+    .milestone-title {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      margin-bottom: 8px;
+    }
+
+    .milestone-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .ms-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 6px;
+      text-align: center;
+    }
+
+    .ms-item span {
+      display: block;
+      font-size: 10px;
+      color: var(--ink-muted);
+    }
+
+    .ms-item strong {
+      display: block;
+      font-size: 12px;
+      color: var(--ink);
+      margin-top: 2px;
+    }
+
+    /* Buttons */
+    .btn-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .btn-primary, .btn-whatsapp, .btn-outline {
+      width: 100%;
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 0.18s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+      border: none;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+    }
+
+    .btn-whatsapp {
+      background: #0f172a;
+      color: #ffffff;
+      border: none;
+    }
+
+    .btn-whatsapp:hover {
+      background: #1e293b;
+    }
+
+    .btn-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border-strong);
+    }
+
+    .btn-outline:hover {
+      background: var(--surface-subtle);
+    }
+
+    /* Mobile Fixed Bottom Bar */
+    .mobile-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 45;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 -6px 24px rgba(15, 23, 42, 0.08);
+    }
+
+    @media (min-width: 992px) {
+      .mobile-bar {
+        display: none;
+      }
+    }
+
+    .mobile-total-label {
+      font-size: 11px;
+      color: var(--ink-muted);
+      font-weight: 500;
+    }
+
+    .mobile-total-val {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+
+    .mobile-bar-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .mobile-cta {
+      border: none;
+      background: var(--primary);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 10px 13px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .mobile-cta.dark {
+      background: var(--ink);
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      background: rgba(15, 23, 42, 0.55);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      overflow-y: auto;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      width: 100%;
+      max-width: 560px;
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+    }
+
+    .modal-box.wide {
+      max-width: 820px;
+    }
+
+    .modal-header {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .modal-header h3 {
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .close-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .modal-body {
+      padding: 20px;
+      overflow-y: auto;
+    }
+
+    .modal-footer {
+      padding: 14px 20px;
+      border-top: 1px solid var(--border);
+      background: var(--bg);
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* Proposal Document Styling */
+    .proposal-sheet {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+      color: var(--ink);
+    }
+
+    .prop-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding-bottom: 18px;
+      border-bottom: 2px solid var(--ink);
+    }
+
+    .prop-agency {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 21px;
+      font-weight: 800;
+    }
+
+    .prop-meta {
+      text-align: right;
+      font-size: 12px;
+      color: var(--ink-secondary);
+    }
+
+    .prop-meta strong {
+      color: var(--ink);
+      font-size: 13px;
+    }
+
+    .prop-parties {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin: 18px 0;
+      padding: 14px;
+      background: var(--bg);
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      font-size: 12px;
+    }
+
+    .prop-parties h4 {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
+    }
+
+    .prop-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0;
+      font-size: 13px;
+    }
+
+    .prop-table th {
+      text-align: left;
+      padding: 10px 12px;
+      background: var(--surface-subtle);
+      border-bottom: 1px solid var(--border-strong);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-secondary);
+    }
+
+    .prop-table th:last-child,
+    .prop-table td:last-child {
+      text-align: right;
+    }
+
+    .prop-table td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .prop-totals {
+      max-width: 300px;
+      margin-left: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 13px;
+    }
+
+    .prop-total-row {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .prop-total-row.grand {
+      padding-top: 8px;
+      margin-top: 4px;
+      border-top: 2px solid var(--ink);
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .prop-terms {
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 11px;
+      color: var(--ink-muted);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    /* Saved Quotes List */
+    .saved-item {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .saved-info strong {
+      font-size: 14px;
+      display: block;
+    }
+
+    .saved-info span {
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .saved-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .mini-btn {
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .mini-btn.del {
+      color: var(--danger);
+      border-color: #fecaca;
+      background: #fef2f2;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      top: 76px;
+      right: 16px;
+      z-index: 100;
+      background: var(--ink);
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 500;
+      box-shadow: var(--shadow-md);
+      transform: translateY(-16px);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.22s ease;
+    }
+
+    .toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    /* Footer */
+    .site-footer {
+      max-width: 1240px;
+      margin: 12px auto 0;
+      padding: 18px 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .site-footer a {
+      color: var(--ink);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    @media print {
+      body {
+        background: #ffffff !important;
+        padding: 0 !important;
+      }
+      .navbar, .hero, .workspace, .mobile-bar, .site-footer, .toast,
+      #historyModal, #proposalModal .modal-header, #proposalModal .modal-footer {
+        display: none !important;
+      }
+      #proposalModal {
+        position: static !important;
+        display: block !important;
+        background: #ffffff !important;
+        padding: 0 !important;
+        overflow: visible !important;
+      }
+      #proposalModal .modal-box {
+        max-width: 100% !important;
+        max-height: none !important;
+        box-shadow: none !important;
+        border-radius: 0 !important;
+      }
+      #proposalModal .modal-body {
+        padding: 0 !important;
+        overflow: visible !important;
+      }
+      .proposal-sheet {
+        border: none !important;
+        padding: 10px !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="brand-wrap">
+        <div class="brand-logo" aria-hidden="true">SB</div>
+        <div class="brand-text">
+          <div class="brand-name">Subhajit Biswas</div>
+          <span class="brand-tag" id="uiRole">Frontend & AI-Assisted Web Developer</span>
+        </div>
+      </div>
+
+      <div class="nav-actions">
+        <!-- Language Switcher -->
+        <div class="pill-toggle" role="group" aria-label="Language selector">
+          <button class="pill-btn active" id="langEN" onclick="setLanguage('en')">EN</button>
+          <button class="pill-btn" id="langBN" onclick="setLanguage('bn')">বাংলা</button>
+          <button class="pill-btn" id="langHI" onclick="setLanguage('hi')">हिन्दी</button>
+        </div>
+
+        <!-- Currency Switcher -->
+        <div class="pill-toggle" role="group" aria-label="Currency selector">
+          <button class="pill-btn active" id="currINR" onclick="setCurrency('INR')">₹</button>
+          <button class="pill-btn" id="currUSD" onclick="setCurrency('USD')">$</button>
+        </div>
+
+        <button class="nav-btn" onclick="openHistoryModal()">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+          </svg>
+          <span class="hide-xs" id="uiSavedNav">Saved</span>
+          <span class="badge-count" id="savedCountBadge">0</span>
+        </button>
+
+        <a class="nav-btn dark" href="https://subhajitbiswas0002-dev.github.io/Subhajit-portfolio/" target="_blank" rel="noopener">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+          </svg>
+          <span id="uiPortfolioNav">Portfolio</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-pill">
+      <span class="avail-dot"></span>
+      <span id="uiHeroPill">Available for Freelance Projects · Starter-Friendly Pricing</span>
+    </div>
+    <h1 id="uiHeroTitle">Build Your Website With Subhajit</h1>
+    <p id="uiHeroDesc">Select your website type, pages, and features below to get an instant transparent budget and delivery timeline. Send your project details directly to my WhatsApp in one click.</p>
+
+    <div class="preset-bar">
+      <span class="preset-label" id="uiPresetLabel">Popular Packages:</span>
+      <button class="preset-chip" id="uiPresetPortfolio" onclick="applyPreset('portfolio')">Creator / Portfolio Site</button>
+      <button class="preset-chip" id="uiPresetShop" onclick="applyPreset('shop')">Local Shop / Business</button>
+      <button class="preset-chip" id="uiPresetStore" onclick="applyPreset('store')">WhatsApp Clothing Store</button>
+      <button class="preset-chip" id="uiPresetReset" onclick="resetConfig()">Reset All</button>
+    </div>
+  </section>
+
+  <!-- Main Workspace -->
+  <main class="workspace">
+    <!-- Left Configurator Column -->
+    <div class="builder-col">
+
+      <!-- Step 1 -->
+      <section class="step-card">
+        <div class="step-header">
+          <div class="step-title-group">
+            <div class="step-num">01</div>
+            <div>
+              <h2 class="step-title" id="uiStep1Title">What Do You Want Me to Build?</h2>
+              <p class="step-desc" id="uiStep1Desc">Choose the website style that best fits your business or personal goal.</p>
+            </div>
+          </div>
+        </div>
+        <div class="option-grid-2" id="projectTypesGrid"></div>
+      </section>
+
+      <!-- Step 2 -->
+      <section class="step-card">
+        <div class="step-header">
+          <div class="step-title-group">
+            <div class="step-num">02</div>
+            <div>
+              <h2 class="step-title" id="uiStep2Title">Number of Pages & Visual Style</h2>
+              <p class="step-desc" id="uiStep2Desc">Choose how many pages/sections you need and the design finish.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-box">
+          <div class="slider-head">
+            <span class="slider-label" id="uiSliderLabel">Estimated Pages / Sections</span>
+            <span class="slider-value-pill" id="pagesValueLabel">4 Pages</span>
+          </div>
+          <input type="range" id="pagesSlider" min="1" max="15" value="4" oninput="updatePages(this.value)" />
+          <div class="slider-ticks" id="uiSliderTicks">
+            <span>1 Page</span>
+            <span>5 Pages</span>
+            <span>10 Pages</span>
+            <span>15 Pages</span>
+          </div>
+        </div>
+
+        <div class="option-grid-3" id="designTiersGrid"></div>
+      </section>
+
+      <!-- Step 3 -->
+      <section class="step-card">
+        <div class="step-header">
+          <div class="step-title-group">
+            <div class="step-num">03</div>
+            <div>
+              <h2 class="step-title" id="uiStep3Title">Extra Features & Add-Ons</h2>
+              <p class="step-desc" id="uiStep3Desc">Pick only what you actually need—keep your budget light and focused.</p>
+            </div>
+          </div>
+        </div>
+        <div class="option-grid-2" id="featuresGrid"></div>
+      </section>
+
+      <!-- Step 4 -->
+      <section class="step-card">
+        <div class="step-header">
+          <div class="step-title-group">
+            <div class="step-num">04</div>
+            <div>
+              <h2 class="step-title" id="uiStep4Title">Delivery Timeline & Support</h2>
+              <p class="step-desc" id="uiStep4Desc">Choose how fast you need launch and optional monthly updates.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="option-grid-3" id="speedGrid" style="margin-bottom: 14px;"></div>
+        <div class="option-grid-3" id="supportGrid"></div>
+      </section>
+
+      <!-- Step 5 -->
+      <section class="step-card">
+        <div class="step-header">
+          <div class="step-title-group">
+            <div class="step-num">05</div>
+            <div>
+              <h2 class="step-title" id="uiStep5Title">Your Details & Project Idea</h2>
+              <p class="step-desc" id="uiStep5Desc">Fill this out so I can reply with a quick mockup plan and confirm your slot.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div class="field-group">
+            <label class="field-label" for="clientName" id="uiLblName">Your Name</label>
+            <input type="text" id="clientName" class="text-input" oninput="syncClientFields()" />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="clientCompany" id="uiLblCompany">Business / Shop / Brand Name</label>
+            <input type="text" id="clientCompany" class="text-input" oninput="syncClientFields()" />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="clientPhone" id="uiLblPhone">Your WhatsApp / Phone</label>
+            <input type="tel" id="clientPhone" class="text-input" oninput="syncClientFields()" />
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="clientEmail" id="uiLblEmail">Your Email (Optional)</label>
+            <input type="email" id="clientEmail" class="text-input" oninput="syncClientFields()" />
+          </div>
+          <div class="field-group form-full">
+            <label class="field-label" for="clientNotes" id="uiLblNotes">Tell Me About Your Website Idea</label>
+            <textarea id="clientNotes" class="textarea-input" oninput="syncClientFields()"></textarea>
+          </div>
+        </div>
+
+        <div class="perks-box" id="uiPerksBox"></div>
+      </section>
+    </div>
+
+    <!-- Right Sticky Summary Panel -->
+    <aside class="summary-col" id="summaryPanel">
+      <div class="summary-card">
+        <div class="summary-top">
+          <div class="summary-eyebrow">
+            <span id="uiEstCost">Estimated Project Cost</span>
+            <span class="live-dot" id="uiLiveTag">LIVE ESTIMATE</span>
+          </div>
+          <div class="total-display" id="liveTotalDisplay">₹0</div>
+          <div class="total-sub">
+            <span id="timelineDisplay">Est. Delivery: 0 Days</span>
+            <span id="etaDateDisplay">Target: --</span>
+          </div>
+        </div>
+
+        <div class="summary-body">
+          <div class="line-items" id="summaryLineItems"></div>
+
+          <!-- Promo Code -->
+          <div class="promo-row">
+            <input type="text" id="promoInput" class="promo-input" placeholder="Discount code (FIRST10)" />
+            <button class="promo-btn" id="uiApplyBtn" onclick="applyPromo()">Apply</button>
+          </div>
+          <div class="promo-msg" id="promoMsg"></div>
+
+          <!-- Payment Milestones -->
+          <div class="milestone-box">
+            <div class="milestone-title" id="uiMsTitle">Easy 3-Step Payment Plan</div>
+            <div class="milestone-grid">
+              <div class="ms-item">
+                <span id="uiMs1">40% Start</span>
+                <strong id="ms1Val">₹0</strong>
+              </div>
+              <div class="ms-item">
+                <span id="uiMs2">30% Preview</span>
+                <strong id="ms2Val">₹0</strong>
+              </div>
+              <div class="ms-item">
+                <span id="uiMs3">30% Launch</span>
+                <strong id="ms3Val">₹0</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="btn-stack">
+            <button class="btn-primary" onclick="sendWhatsAppQuote()">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+              <span id="uiWaBtn">Send Project Request on WhatsApp</span>
+            </button>
+
+            <button class="btn-whatsapp" onclick="openProposalModal()">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+              <span id="uiPdfBtn">Download PDF Estimate Slip</span>
+            </button>
+
+            <div class="btn-row-2">
+              <button class="btn-outline" onclick="saveCurrentQuote()">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
+                  <polyline points="17 21 17 13 7 13 7 21"></polyline>
+                  <polyline points="7 3 7 8 15 8"></polyline>
+                </svg>
+                <span id="uiSaveBtn">Save Plan</span>
+              </button>
+              <button class="btn-outline" onclick="copyQuoteText()">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span id="uiCopyBtn">Copy Details</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <span><strong>Subhajit Biswas</strong> · Kakdwip, West Bengal · <a href="mailto:subhajitbiswas0002@gmail.com">subhajitbiswas0002@gmail.com</a></span>
+    <span id="uiFooterPromo">Use <strong>FIRST10</strong> for 10% off your first website project</span>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Bar -->
+  <div class="mobile-bar">
+    <div>
+      <div class="mobile-total-label" id="mobileTimelineLabel">Est. 5 Days · Total</div>
+      <div class="mobile-total-val" id="mobileTotalDisplay">₹0</div>
+    </div>
+    <div class="mobile-bar-actions">
+      <button class="mobile-cta dark" id="uiMobDetails" onclick="scrollToSummary()">Details</button>
+      <button class="mobile-cta" id="uiMobWa" onclick="sendWhatsAppQuote()">WhatsApp</button>
+    </div>
+  </div>
+
+  <!-- Formal PDF Estimate Modal -->
+  <div class="modal-backdrop" id="proposalModal" onclick="closeOnBackdrop(event, 'proposalModal')">
+    <div class="modal-box wide">
+      <div class="modal-header">
+        <h3 id="uiPdfModalTitle">Project Estimate & Proposal Slip</h3>
+        <button class="close-btn" onclick="closeModal('proposalModal')" aria-label="Close">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="proposal-sheet" id="proposalSheetContent"></div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-outline" style="width:auto;" id="uiClosePdf" onclick="closeModal('proposalModal')">Close</button>
+        <button class="btn-whatsapp" style="width:auto;" id="uiPdfWaBtn" onclick="sendWhatsAppQuote()">Send on WhatsApp</button>
+        <button class="btn-primary" style="width:auto;" id="uiPrintBtn" onclick="window.print()">Print / Save PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Saved Quotes Modal -->
+  <div class="modal-backdrop" id="historyModal" onclick="closeOnBackdrop(event, 'historyModal')">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="uiSavedModalTitle">Saved Project Plans</h3>
+        <button class="close-btn" onclick="closeModal('historyModal')" aria-label="Close">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="historyListContainer"></div>
+      <div class="modal-footer">
+        <button class="btn-outline" style="width:auto;" id="uiCloseSaved" onclick="closeModal('historyModal')">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">Notification</div>
+
+  <script>
+    /* =========================================================================
+       DEVELOPER PROFILE & MULTI-LANGUAGE DICTIONARY (EN / BN / HI)
+    ========================================================================= */
+    const DEV_PROFILE = {
+      name: "Subhajit Biswas",
+      email: "subhajitbiswas0002@gmail.com",
+      whatsapp: "917679753071",
+      phoneDisplay: "+91 76797 53071",
+      location: "Kakdwip, West Bengal, India"
+    };
+
+    const USD_RATE = 85;
+
+    const I18N = {
+      en: {
+        role: "Frontend & AI-Assisted Web Developer",
+        savedNav: "Saved",
+        portfolioNav: "Portfolio",
+        heroPill: "Available for Freelance Projects · Starter-Friendly Pricing",
+        heroTitle: "Build Your Website With Subhajit",
+        heroDesc: "Select your website type, pages, and features below to get an instant transparent budget and delivery timeline. Send your project details directly to my WhatsApp in one click.",
+        presetLabel: "Popular Packages:",
+        presetPortfolio: "Creator / Portfolio Site",
+        presetShop: "Local Shop / Business",
+        presetStore: "WhatsApp Clothing Store",
+        presetReset: "Reset All",
+        step1Title: "What Do You Want Me to Build?",
+        step1Desc: "Choose the website style that best fits your business or personal goal.",
+        step2Title: "Number of Pages & Visual Style",
+        step2Desc: "Choose how many pages/sections you need and the design finish.",
+        sliderLabel: "Estimated Pages / Sections",
+        pageWord: "Page",
+        pagesWord: "Pages",
+        step3Title: "Extra Features & Add-Ons",
+        step3Desc: "Pick only what you actually need—keep your budget light and focused.",
+        step4Title: "Delivery Timeline & Support",
+        step4Desc: "Choose how fast you need launch and optional monthly updates.",
+        step5Title: "Your Details & Project Idea",
+        step5Desc: "Fill this out so I can reply with a quick mockup plan and confirm your slot.",
+        lblName: "Your Name",
+        phName: "e.g., Rahul Roy",
+        lblCompany: "Business / Shop / Brand Name",
+        phCompany: "e.g., Roy Electronics / Personal",
+        lblPhone: "Your WhatsApp / Phone",
+        phPhone: "+91 98XXX XXXXX",
+        lblEmail: "Your Email (Optional)",
+        phEmail: "you@gmail.com",
+        lblNotes: "Tell Me About Your Website Idea",
+        phNotes: "What does your business do? Any reference website or color preference...",
+        perks: [
+          "Mobile-First Responsive Design Included",
+          "Free GitHub Pages Hosting Setup",
+          "15 Days Free Bug Fixes"
+        ],
+        estCost: "Estimated Project Cost",
+        liveTag: "LIVE ESTIMATE",
+        estDelivery: "Est. Delivery",
+        daysWord: "Days",
+        daysShort: "days",
+        targetWord: "Target",
+        fromWord: "From",
+        includedWord: "Included",
+        standardWord: "Standard",
+        freeWord: "Free",
+        promoPh: "Discount code (try FIRST10)",
+        applyBtn: "Apply",
+        msTitle: "Easy 3-Step Payment Plan",
+        ms1: "40% Start",
+        ms2: "30% Preview",
+        ms3: "30% Launch",
+        waBtn: "Send Project Request on WhatsApp",
+        pdfBtn: "Download PDF Estimate Slip",
+        saveBtn: "Save Plan",
+        copyBtn: "Copy Details",
+        footerPromo: "Use <strong>FIRST10</strong> for 10% off your first website project",
+        mobDetails: "Details",
+        mobWa: "WhatsApp",
+        mobTotal: "Final Total",
+        pdfModalTitle: "Project Estimate & Proposal Slip",
+        savedModalTitle: "Saved Project Plans",
+        closeBtn: "Close",
+        pdfWaBtn: "Send on WhatsApp",
+        printBtn: "Print / Save PDF",
+        loadBtn: "Load",
+        delBtn: "Delete",
+        noSaved: "No saved plans yet. Select your features and click 'Save Plan'.",
+        promoOk: "Applied:",
+        promoErr: "Invalid code. Try FIRST10 or FRIEND15.",
+        toastSaved: "Project plan saved",
+        toastLoaded: "Saved plan loaded",
+        toastCopied: "Project summary copied",
+        toastReset: "Estimator reset",
+        toastPreset: "Starter package loaded",
+        toastLang: "Language switched to English",
+        types: {
+          landing: { name: "Landing Page / Portfolio", desc: "Clean single-page site for creators, freelancers, events, or product launches." },
+          business: { name: "Business / Local Shop Website", desc: "Multi-page site for shops, coaching centers, gyms, salons, or local brands." },
+          ecommerce: { name: "Online Store (WhatsApp Checkout)", desc: "Product catalog, size/color filter, shopping bag, coupons & WhatsApp order slip." },
+          webapp: { name: "Custom Web App / Interactive Tool", desc: "Calculators, voting apps, booking flows, trackers, or custom interactive UI." }
+        },
+        tiers: {
+          clean: { name: "Clean Modern UI", desc: "Minimal, fast-loading layout that looks sharp on mobile and desktop." },
+          custom: { name: "Custom Brand UI", desc: "Tailored brand colors, smooth hover micro-animations & custom cards." },
+          motion3d: { name: "Interactive 3D & Motion", desc: "Three.js interactive 3D visuals and high-impact modern transitions." }
+        },
+        features: {
+          whatsapp: { name: "WhatsApp Order / Inquiry Button", desc: "Auto-formatted customer message sent straight to your WhatsApp." },
+          contact_map: { name: "Contact Form & Google Maps", desc: "Working email inquiry form plus interactive shop location map." },
+          seo: { name: "Basic SEO & Speed Optimization", desc: "Google meta tags, WhatsApp link preview card & fast image loading." },
+          catalog: { name: "Filterable Gallery / Product List", desc: "Search bar, category tabs, and quick-view popup for products or photos." },
+          pdf_slip: { name: "Printable PDF Invoice / Slip", desc: "One-click downloadable order receipt, quote, or booking slip PDF." },
+          multilang: { name: "English / Bengali / Hindi Switcher", desc: "Easy language toggle for local and regional customers." },
+          domain: { name: "Custom Domain (.in / .com) Setup", desc: "DNS linking & HTTPS SSL setup (domain purchased separately)." },
+          branding: { name: "Starter Logo & Social Banner", desc: "Clean minimal logo plus matching Instagram / WhatsApp banner." }
+        },
+        speeds: {
+          flexible: { name: "Flexible", desc: "Extra time · Save 10%", tag: "-10% Off" },
+          standard: { name: "Standard", desc: "Balanced quality & pace", tag: "Standard" },
+          express: { name: "Urgent Express", desc: "Faster delivery · +20%", tag: "+20% Rush" }
+        },
+        supports: {
+          none: { name: "15-Day Free Fixes", desc: "Included free after site launch" },
+          month1: { name: "1 Month Care Plan", desc: "Text/photo edits & minor tweaks" },
+          month3: { name: "3 Months Priority", desc: "Regular updates & priority help" }
+        }
+      },
+      bn: {
+        role: "ফ্রন্টএন্ড ও এআই ওয়েব ডেভেলপার",
+        savedNav: "সেভ করা",
+        portfolioNav: "পোর্টফোলিও",
+        heroPill: "ফ্রিল্যান্স কাজের জন্য উপলব্ধ · সাশ্রয়ী শুরুয়াতি দাম",
+        heroTitle: "শুভজিৎ-এর সাথে আপনার ওয়েবসাইট বানান",
+        heroDesc: "নিচ থেকে আপনার ওয়েবসাইটের ধরন, পেজ এবং ফিচার বেছে নিন—সাথে সাথেই আনুমানিক খরচ ও সময় জেনে এক ক্লিকেই সরাসরি হোয়াটসঅ্যাপে প্রজেক্ট রিকোয়েস্ট পাঠান।",
+        presetLabel: "জনপ্রিয় প্যাকেজ:",
+        presetPortfolio: "পোর্টফোলিও / ক্রিয়েটর সাইট",
+        presetShop: "দোকান / বিজনেস সাইট",
+        presetStore: "হোয়াটসঅ্যাপ ক্লোথিং স্টোর",
+        presetReset: "রিসেট করুন",
+        step1Title: "আপনি কী ধরনের ওয়েবসাইট বানাতে চান?",
+        step1Desc: "আপনার ব্যবসা বা ব্যক্তিগত কাজের সাথে মানানসই ধরনটি বেছে নিন।",
+        step2Title: "পেজ সংখ্যা ও ডিজাইন স্টাইল",
+        step2Desc: "কয়টি পেজ লাগবে এবং ডিজাইন কতটা প্রিমিয়াম চান তা ঠিক করুন।",
+        sliderLabel: "আনুমানিক পেজ / সেকশন সংখ্যা",
+        pageWord: "পেজ",
+        pagesWord: "পেজ",
+        step3Title: "অতিরিক্ত ফিচার ও অ্যাড-অন",
+        step3Desc: "শুধুমাত্র আপনার প্রয়োজনীয় ফিচারগুলোই যোগ করুন যাতে বাজেট কম থাকে।",
+        step4Title: "ডেলিভারি সময় ও সাপোর্ট প্ল্যান",
+        step4Desc: "কত তাড়াতাড়ি সাইট চান এবং লঞ্চের পর আপডেট সাপোর্ট লাগবে কিনা বেছে নিন।",
+        step5Title: "আপনার তথ্য ও প্রজেক্টের আইডিয়া",
+        step5Desc: "নিচের তথ্যগুলো দিলে আমি দ্রুত ডিজাইন প্ল্যান ও সময় জানিয়ে রিপ্লাই করব।",
+        lblName: "আপনার নাম",
+        phName: "যেমন: রাহুল রায়",
+        lblCompany: "ব্যবসা / দোকান / ব্র্যান্ডের নাম",
+        phCompany: "যেমন: রায় ইলেকট্রনিক্স / ব্যক্তিগত",
+        lblPhone: "আপনার হোয়াটসঅ্যাপ / ফোন নম্বর",
+        phPhone: "+91 98XXX XXXXX",
+        lblEmail: "আপনার ইমেল (ঐচ্ছিক)",
+        phEmail: "you@gmail.com",
+        lblNotes: "আপনার ওয়েবসাইট সম্পর্কে কিছু লিখুন",
+        phNotes: "আপনার ব্যবসা কী নিয়ে? কোনো পছন্দের রঙ বা রেফারেন্স সাইট থাকলে লিখুন...",
+        perks: [
+          "মোবাইল-ফ্রেন্ডলি রেসপনসিভ ডিজাইন ফ্রি",
+          "ফ্রি গিটহাব পেজেস হোস্টিং সেটআপ",
+          "১৫ দিন ফ্রি বাগ ফিক্স সাপোর্ট"
+        ],
+        estCost: "আনুমানিক প্রজেক্ট খরচ",
+        liveTag: "লাইভ হিসাব",
+        estDelivery: "আনুমানিক সময়",
+        daysWord: "দিন",
+        daysShort: "দিন",
+        targetWord: "সম্ভাব্য তারিখ",
+        fromWord: "শুরু",
+        includedWord: "যুক্ত আছে",
+        standardWord: "স্ট্যান্ডার্ড",
+        freeWord: "ফ্রি",
+        promoPh: "ডিসকাউন্ট কোড (FIRST10)",
+        applyBtn: "অ্যাপ্লাই",
+        msTitle: "সহজ ৩ ধাপে পেমেন্ট প্ল্যান",
+        ms1: "৪০% শুরুতে",
+        ms2: "৩০% ডেমো দেখে",
+        ms3: "৩০% শেষে",
+        waBtn: "হোয়াটসঅ্যাপে প্রজেক্ট রিকোয়েস্ট পাঠান",
+        pdfBtn: "পিডিএফ এস্টিমেট স্লিপ ডাউনলোড",
+        saveBtn: "প্ল্যান সেভ",
+        copyBtn: "কপি করুন",
+        footerPromo: "প্রথম ওয়েবসাইট প্রজেক্টে ১০% ছাড়ের জন্য <strong>FIRST10</strong> ব্যবহার করুন",
+        mobDetails: "বিস্তারিত",
+        mobWa: "হোয়াটসঅ্যাপ",
+        mobTotal: "মোট খরচ",
+        pdfModalTitle: "প্রজেক্ট এস্টিমেট ও কোটেশন স্লিপ",
+        savedModalTitle: "সেভ করা প্রজেক্ট প্ল্যান",
+        closeBtn: "বন্ধ করুন",
+        pdfWaBtn: "হোয়াটসঅ্যাপে পাঠান",
+        printBtn: "প্রিন্ট / পিডিএফ সেভ",
+        loadBtn: "লোড",
+        delBtn: "মুছুন",
+        noSaved: "এখনো কোনো প্ল্যান সেভ করা হয়নি। ফিচার সিলেক্ট করে 'প্ল্যান সেভ' বাটনে চাপুন।",
+        promoOk: "যুক্ত হয়েছে:",
+        promoErr: "ভুল কোড। FIRST10 বা FRIEND15 ব্যবহার করুন।",
+        toastSaved: "প্রজেক্ট প্ল্যান সেভ হয়েছে",
+        toastLoaded: "সেভ করা প্ল্যান লোড হয়েছে",
+        toastCopied: "প্রজেক্টের বিবরণ কপি হয়েছে",
+        toastReset: "রিসেট করা হয়েছে",
+        toastPreset: "প্যাকেজ লোড হয়েছে",
+        toastLang: "ভাষা বাংলায় পরিবর্তন হয়েছে",
+        types: {
+          landing: { name: "ল্যান্ডিং পেজ / পোর্টফোলিও", desc: "ক্রিয়েটর, ফ্রিল্যান্সার, ইভেন্ট বা একটি প্রোডাক্ট দেখানোর জন্য সিঙ্গেল-পেজ সাইট।" },
+          business: { name: "ব্যবসা / দোকানের ওয়েবসাইট", desc: "দোকান, কোচিং সেন্টার, জিম, পার্লার বা লোকাল ব্র্যান্ডের জন্য মাল্টি-পেজ সাইট।" },
+          ecommerce: { name: "অনলাইন স্টোর (হোয়াটসঅ্যাপ অর্ডার)", desc: "প্রোডাক্ট ক্যাটালগ, সাইজ/কালার ফিল্টার, কার্ট, কুপন ও হোয়াটসঅ্যাপ অর্ডার স্লিপ।" },
+          webapp: { name: "কাস্টম ওয়েব অ্যাপ / টুল", desc: "ক্যালকুলেটর, ভোটিং অ্যাপ, বুকিং সিস্টেম, ট্র্যাকার বা কাস্টম ইন্টারেক্টিভ অ্যাপ।" }
+        },
+        tiers: {
+          clean: { name: "ক্লিন মডার্ন ডিজাইন", desc: "মোবাইল ও কম্পিউটারে দ্রুত লোড হওয়া পরিষ্কার ও আধুনিক ডিজাইন।" },
+          custom: { name: "কাস্টম ব্র্যান্ড ডিজাইন", desc: "আপনার ব্র্যান্ডের রঙ অনুযায়ী কাস্টম কার্ড ও স্মুথ অ্যানিমেশন।" },
+          motion3d: { name: "৩ডি ও প্রিমিয়াম মোশন", desc: "Three.js ইন্টারেক্টিভ ৩ডি ভিজ্যুয়াল ও হাই-লেভেল মডার্ন ইফেক্ট।" }
+        },
+        features: {
+          whatsapp: { name: "হোয়াটসঅ্যাপ অর্ডার / ইনকোয়ারি বাটন", desc: "কাস্টমারের মেসেজ সুন্দরভাবে সাজানো হয়ে সরাসরি আপনার হোয়াটসঅ্যাপে আসবে।" },
+          contact_map: { name: "কন্টাক্ট ফর্ম ও গুগল ম্যাপ", desc: "কাজের ইমেল ইনকোয়ারি ফর্ম এবং দোকানের লোকেশন ম্যাপ।" },
+          seo: { name: "বেসিক এসইও ও স্পিড অপটিমাইজেশন", desc: "গুগল সার্চ মেটা ট্যাগ, হোয়াটসঅ্যাপ প্রিভিউ কার্ড ও দ্রুত লোডিং।" },
+          catalog: { name: "ফিল্টার গ্যালারি / প্রোডাক্ট লিস্ট", desc: "সার্চ বার, ক্যাটাগরি ট্যাব এবং কুইক-ভিউ পপআপ।" },
+          pdf_slip: { name: "প্রিন্টেবল পিডিএফ বিল / স্লিপ", desc: "এক ক্লিকেই অর্ডার রিসিপ্ট বা কোটেশন পিডিএফ ডাউনলোড।" },
+          multilang: { name: "ইংরেজি / বাংলা / হিন্দি সুইচার", desc: "লোকাল কাস্টমারদের জন্য সহজ ভাষা পরিবর্তনের বাটন।" },
+          domain: { name: "কাস্টম ডোমেইন (.in / .com) সেটআপ", desc: "নিজের ডোমেইন ও HTTPS সিকিউরিটি সেটআপ (ডোমেইন আলাদা কিনতে হবে)।" },
+          branding: { name: "স্টার্টার লোগো ও সোশ্যাল ব্যানার", desc: "একটি ক্লিন লোগো এবং ম্যাচিং ইনস্টাগ্রাম/হোয়াটসঅ্যাপ ব্যানার।" }
+        },
+        speeds: {
+          flexible: { name: "ফ্লেক্সিবল", desc: "বাড়তি সময় · ১০% ছাড়", tag: "-১০% ছাড়" },
+          standard: { name: "স্ট্যান্ডার্ড", desc: "স্বাভাবিক গতি ও কোয়ালিটি", tag: "স্ট্যান্ডার্ড" },
+          express: { name: "জরুরি এক্সপ্রেস", desc: "দ্রুত ডেলিভারি · +২০%", tag: "+২০% দ্রুত" }
+        },
+        supports: {
+          none: { name: "১৫ দিন ফ্রি সাপোর্ট", desc: "সাইট লঞ্চের পর সম্পূর্ণ ফ্রি" },
+          month1: { name: "১ মাস কেয়ার প্ল্যান", desc: "ছবি/লেখা পরিবর্তন ও ছোট এডিট" },
+          month3: { name: "৩ মাস প্রাইওরিটি", desc: "নিয়মিত আপডেট ও দ্রুত সাপোর্ট" }
+        }
+      },
+      hi: {
+        role: "फ्रंटएंड और एआई वेब डेवलपर",
+        savedNav: "सेव्ड",
+        portfolioNav: "पोर्टफोलियो",
+        heroPill: "फ्रीलांस प्रोजेक्ट्स के लिए उपलब्ध · किफायती शुरुआती कीमत",
+        heroTitle: "सुभजीत के साथ अपनी वेबसाइट बनवाएं",
+        heroDesc: "नीचे अपनी वेबसाइट का प्रकार, पेज और फीचर्स चुनें—तुरंत अनुमानित बजट और समय जानें और एक क्लिक में सीधे व्हाट्सएप पर प्रोजेक्ट रिक्वेस्ट भेजें।",
+        presetLabel: "लोकप्रिय पैकेज:",
+        presetPortfolio: "क्रिएटर / पोर्टफोलियो साइट",
+        presetShop: "दुकान / बिज़नेस साइट",
+        presetStore: "व्हाट्सएप क्लोथिंग स्टोर",
+        presetReset: "रीसेट करें",
+        step1Title: "आप किस तरह की वेबसाइट बनवाना चाहते हैं?",
+        step1Desc: "अपने बिज़नेस या पर्सनल काम के अनुसार सही वेबसाइट चुनें।",
+        step2Title: "पेज की संख्या और डिज़ाइन स्टाइल",
+        step2Desc: "तय करें कि कितने पेज चाहिए और डिज़ाइन कितना प्रीमियम होगा।",
+        sliderLabel: "अनुमानित पेज / सेक्शन",
+        pageWord: "पेज",
+        pagesWord: "पेज",
+        step3Title: "अतिरिक्त फीचर्स और ऐड-ऑन",
+        step3Desc: "सिर्फ वही फीचर्स चुनें जिनकी आपको ज़रूरत है ताकि बजट कम रहे।",
+        step4Title: "डिलीवरी समय और सपोर्ट प्लान",
+        step4Desc: "कितनी जल्दी वेबसाइट चाहिए और लॉन्च के बाद अपडेट सपोर्ट चुनें।",
+        step5Title: "आपकी जानकारी और प्रोजेक्ट आइडिया",
+        step5Desc: "जानकारी भरें ताकि मैं तुरंत प्लान और समय बताकर रिप्लाई कर सकूँ।",
+        lblName: "आपका नाम",
+        phName: "जैसे: राहुल रॉय",
+        lblCompany: "बिज़नेस / दुकान / ब्रांड का नाम",
+        phCompany: "जैसे: रॉय इलेक्ट्रॉनिक्स / पर्सनल",
+        lblPhone: "आपका व्हाट्सएप / फोन नंबर",
+        phPhone: "+91 98XXX XXXXX",
+        lblEmail: "आपका ईमेल (वैकल्पिक)",
+        phEmail: "you@gmail.com",
+        lblNotes: "अपनी वेबसाइट के बारे में बताएं",
+        phNotes: "आपका बिज़नेस क्या है? कोई पसंदीदा रंग या रेफरेंस वेबसाइट...",
+        perks: [
+          "मोबाइल-फ्रेंडली रिस्पॉन्सिव डिज़ाइन शामिल",
+          "फ्री गिटहब पेजेस होस्टिंग सेटअप",
+          "15 दिन फ्री बग फिक्स सपोर्ट"
+        ],
+        estCost: "अनुमानित प्रोजेक्ट खर्च",
+        liveTag: "लाइव एस्टीमेट",
+        estDelivery: "अनुमानित समय",
+        daysWord: "दिन",
+        daysShort: "दिन",
+        targetWord: "संभावित तारीख",
+        fromWord: "शुरू",
+        includedWord: "शामिल",
+        standardWord: "स्टैंडर्ड",
+        freeWord: "फ्री",
+        promoPh: "डिस्काउंट कोड (FIRST10)",
+        applyBtn: "अप्लाई",
+        msTitle: "आसान 3-स्टेप पेमेंट प्लान",
+        ms1: "40% शुरुआत",
+        ms2: "30% डेमो पर",
+        ms3: "30% लॉन्च पर",
+        waBtn: "व्हाट्सएप पर प्रोजेक्ट रिक्वेस्ट भेजें",
+        pdfBtn: "PDF एस्टीमेट स्लिप डाउनलोड करें",
+        saveBtn: "प्लान सेव",
+        copyBtn: "कॉपी करें",
+        footerPromo: "पहले वेबसाइट प्रोजेक्ट पर 10% छूट के लिए <strong>FIRST10</strong> उपयोग करें",
+        mobDetails: "विवरण",
+        mobWa: "व्हाट्सएप",
+        mobTotal: "कुल खर्च",
+        pdfModalTitle: "प्रोजेक्ट एस्टीमेट और कोटेशन स्लिप",
+        savedModalTitle: "सेव किए गए प्रोजेक्ट प्लान",
+        closeBtn: "बंद करें",
+        pdfWaBtn: "व्हाट्सएप पर भेजें",
+        printBtn: "प्रिंट / PDF सेव",
+        loadBtn: "लोड",
+        delBtn: "हटाएं",
+        noSaved: "अभी कोई प्लान सेव नहीं है। फीचर्स चुनकर 'प्लान सेव' पर क्लिक करें।",
+        promoOk: "लागू हो गया:",
+        promoErr: "गलत कोड। FIRST10 या FRIEND15 आज़माएं।",
+        toastSaved: "प्रोजेक्ट प्लान सेव हो गया",
+        toastLoaded: "सेव प्लान लोड हो गया",
+        toastCopied: "प्रोजेक्ट विवरण कॉपी हो गया",
+        toastReset: "रीसेट किया गया",
+        toastPreset: "पैकेज लोड हो गया",
+        toastLang: "भाषा हिन्दी में बदल गई",
+        types: {
+          landing: { name: "लैंडिंग पेज / पोर्टफोलियो", desc: "क्रिएटर्स, फ्रीलांसर्स, इवेंट्स या सिंगल प्रोडक्ट के लिए सिंगल-पेज साइट।" },
+          business: { name: "बिज़नेस / दुकान की वेबसाइट", desc: "दुकानों, कोचिंग सेंटर, जिम, सैलून या लोकल ब्रांड्स के लिए मल्टी-पेज साइट।" },
+          ecommerce: { name: "ऑनलाइन स्टोर (व्हाट्सएप चेकआउट)", desc: "प्रोडक्ट कैटलॉग, साइज़/कलर फिल्टर, कार्ट, कूपन और व्हाट्सएप ऑर्डर स्लिप।" },
+          webapp: { name: "कस्टम वेब ऐप / टूल", desc: "कैलकुलेटर, वोटिंग ऐप, बुकिंग सिस्टम, ट्रैकर या कस्टम इंटरैक्टिव ऐप।" }
+        },
+        tiers: {
+          clean: { name: "क्लीन मॉडर्न UI", desc: "मोबाइल और डेस्कटॉप पर तेज़ खुलने वाला साफ और आधुनिक डिज़ाइन।" },
+          custom: { name: "कस्टम ब्रांड UI", desc: "आपके ब्रांड कलर के हिसाब से कस्टम कार्ड्स और स्मूथ एनिमेशन।" },
+          motion3d: { name: "3D और प्रीमियम मोशन", desc: "Three.js इंटरैक्टिव 3D विज़ुअल और हाई-लेवल मॉडर्न ट्रांज़िशन।" }
+        },
+        features: {
+          whatsapp: { name: "व्हाट्सएप ऑर्डर / इंक्वायरी बटन", desc: "ग्राहक का मैसेज साफ फॉर्मेट में सीधे आपके व्हाट्सएप पर आएगा।" },
+          contact_map: { name: "कॉन्टैक्ट फॉर्म और गूगल मैप", desc: "ईमेल इंक्वायरी फॉर्म और दुकान का इंटरैक्टिव गूगल मैप लोकेशन।" },
+          seo: { name: "बेसिक SEO और स्पीड ऑप्टिमाइज़ेशन", desc: "गूगल मेटा टैग्स, व्हाट्सएप प्रीव्यू कार्ड और फास्ट लोडिंग।" },
+          catalog: { name: "फिल्टर गैलरी / प्रोडक्ट लिस्ट", desc: "सर्च बार, कैटेगरी टैब और प्रोडक्ट क्विक-व्यू पॉपअप।" },
+          pdf_slip: { name: "प्रिंटेबल PDF बिल / स्लिप", desc: "एक क्लिक में ऑर्डर रसीद या कोटेशन PDF डाउनलोड।" },
+          multilang: { name: "अंग्रेज़ी / बंगाली / हिन्दी स्विचर", desc: "लोकल ग्राहकों के लिए आसान भाषा बदलने का विकल्प।" },
+          domain: { name: "कस्टम डोमेन (.in / .com) सेटअप", desc: "DNS लिंकिंग और HTTPS SSL सेटअप (डोमेन अलग से खरीदना होगा)।" },
+          branding: { name: "स्टार्टर लोगो और सोशल बैनर", desc: "क्लीन मिनिमल लोगो और मैचिंग इंस्टाग्राम/व्हाट्सएप बैनर।" }
+        },
+        speeds: {
+          flexible: { name: "फ्लेक्सिबल", desc: "थोड़ा ज़्यादा समय · 10% छूट", tag: "-10% छूट" },
+          standard: { name: "स्टैंडर्ड", desc: "संतुलित क्वालिटी और समय", tag: "स्टैंडर्ड" },
+          express: { name: "अर्जेंट एक्सप्रेस", desc: "तेज़ डिलीवरी · +20%", tag: "+20% फास्ट" }
+        },
+        supports: {
+          none: { name: "15 दिन फ्री सपोर्ट", desc: "लॉन्च के बाद पूरी तरह फ्री" },
+          month1: { name: "1 महीना केयर प्लान", desc: "टेक्स्ट/फोटो बदलाव और छोटे एडिट" },
+          month3: { name: "3 महीने प्रायोरिटी", desc: "नियमित अपडेट और तेज़ सहायता" }
+        }
+      }
+    };
+
+    const PROJECT_TYPES = [
+      { id: "landing", baseINR: 1499, perPageINR: 250, baseDays: 2, defaultPages: 1,
+        icon: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line></svg>` },
+      { id: "business", baseINR: 2999, perPageINR: 350, baseDays: 5, defaultPages: 4,
+        icon: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18"></path><path d="M5 21V7l8-4v18"></path><path d="M19 21V11l-6-4"></path></svg>` },
+      { id: "ecommerce", baseINR: 4999, perPageINR: 450, baseDays: 8, defaultPages: 6,
+        icon: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>` },
+      { id: "webapp", baseINR: 7999, perPageINR: 600, baseDays: 12, defaultPages: 8,
+        icon: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>` }
+    ];
+
+    const DESIGN_TIERS = [
+      { id: "clean", multiplier: 1.0, extraDays: 0 },
+      { id: "custom", multiplier: 1.25, extraDays: 2 },
+      { id: "motion3d", multiplier: 1.5, extraDays: 4 }
+    ];
+
+    const FEATURES = [
+      { id: "whatsapp", priceINR: 399, days: 1, icon: `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>` },
+      { id: "contact_map", priceINR: 299, days: 1, icon: `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>` },
+      { id: "seo", priceINR: 499, days: 1, icon: `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>` },
+      { id: "catalog", priceINR: 699, days: 1, icon: `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>` },
+      { id: "pdf_slip", priceINR: 899, days: 2, icon: `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>` },
+      { id: "multilang", priceINR: 799, days: 2, icon: `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>` },
+      { id: "domain", priceINR: 499, days: 1, icon: `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>` },
+      { id: "branding", priceINR: 599, days: 1, icon: `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path></svg>` }
+    ];
+
+    const SPEEDS = [
+      { id: "flexible", priceFactor: -0.10, timeFactor: 1.3 },
+      { id: "standard", priceFactor: 0, timeFactor: 1.0 },
+      { id: "express", priceFactor: 0.20, timeFactor: 0.7 }
+    ];
+
+    const SUPPORTS = [
+      { id: "none", priceINR: 0 },
+      { id: "month1", priceINR: 499 },
+      { id: "month3", priceINR: 1299 }
+    ];
+
+    const PROMO_CODES = {
+      FIRST10: { percent: 10, label: "10% Off" },
+      FRIEND15: { percent: 15, label: "15% Off" },
+      SUBHO20: { percent: 20, label: "20% Off" }
+    };
+
+    /* =========================================================================
+       STATE
+    ========================================================================= */
+    let currentLang = localStorage.getItem("subhajit_lang") || "en";
+    if (!I18N[currentLang]) currentLang = "en";
+
+    let state = {
+      currency: "INR",
+      projectType: "business",
+      pages: 4,
+      designTier: "clean",
+      features: ["whatsapp"],
+      speed: "standard",
+      support: "none",
+      promoCode: null,
+      client: { name: "", company: "", phone: "", email: "", notes: "" }
+    };
+
+    let displayedTotalINR = 0;
+    let animFrame = null;
+
+    function L() {
+      return I18N[currentLang];
+    }
+
+    /* =========================================================================
+       LANGUAGE & STATIC UI TRANSLATION
+    ========================================================================= */
+    function setLanguage(lang, silent = false) {
+      currentLang = lang;
+      localStorage.setItem("subhajit_lang", lang);
+      document.documentElement.lang = lang;
+
+      document.getElementById("langEN").classList.toggle("active", lang === "en");
+      document.getElementById("langBN").classList.toggle("active", lang === "bn");
+      document.getElementById("langHI").classList.toggle("active", lang === "hi");
+
+      applyStaticTranslations();
+      renderSelectors();
+      recalculate(true);
+
+      if (!silent) showToast(L().toastLang);
+    }
+
+    function applyStaticTranslations() {
+      const t = L();
+      const setText = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+
+      setText("uiRole", t.role);
+      setText("uiSavedNav", t.savedNav);
+      setText("uiPortfolioNav", t.portfolioNav);
+      setText("uiHeroPill", t.heroPill);
+      setText("uiHeroTitle", t.heroTitle);
+      setText("uiHeroDesc", t.heroDesc);
+      setText("uiPresetLabel", t.presetLabel);
+      setText("uiPresetPortfolio", t.presetPortfolio);
+      setText("uiPresetShop", t.presetShop);
+      setText("uiPresetStore", t.presetStore);
+      setText("uiPresetReset", t.presetReset);
+
+      setText("uiStep1Title", t.step1Title);
+      setText("uiStep1Desc", t.step1Desc);
+      setText("uiStep2Title", t.step2Title);
+      setText("uiStep2Desc", t.step2Desc);
+      setText("uiSliderLabel", t.sliderLabel);
+      document.getElementById("uiSliderTicks").innerHTML = `
+        <span>1 ${t.pageWord}</span>
+        <span>5 ${t.pagesWord}</span>
+        <span>10 ${t.pagesWord}</span>
+        <span>15 ${t.pagesWord}</span>
+      `;
+
+      setText("uiStep3Title", t.step3Title);
+      setText("uiStep3Desc", t.step3Desc);
+      setText("uiStep4Title", t.step4Title);
+      setText("uiStep4Desc", t.step4Desc);
+      setText("uiStep5Title", t.step5Title);
+      setText("uiStep5Desc", t.step5Desc);
+
+      setText("uiLblName", t.lblName);
+      setText("uiLblCompany", t.lblCompany);
+      setText("uiLblPhone", t.lblPhone);
+      setText("uiLblEmail", t.lblEmail);
+      setText("uiLblNotes", t.lblNotes);
+
+      document.getElementById("clientName").placeholder = t.phName;
+      document.getElementById("clientCompany").placeholder = t.phCompany;
+      document.getElementById("clientPhone").placeholder = t.phPhone;
+      document.getElementById("clientEmail").placeholder = t.phEmail;
+      document.getElementById("clientNotes").placeholder = t.phNotes;
+
+      document.getElementById("uiPerksBox").innerHTML = t.perks.map((p) => `
+        <span class="perk-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          ${p}
+        </span>
+      `).join("");
+
+      setText("uiEstCost", t.estCost);
+      setText("uiLiveTag", t.liveTag);
+      document.getElementById("promoInput").placeholder = t.promoPh;
+      setText("uiApplyBtn", t.applyBtn);
+      setText("uiMsTitle", t.msTitle);
+      setText("uiMs1", t.ms1);
+      setText("uiMs2", t.ms2);
+      setText("uiMs3", t.ms3);
+      setText("uiWaBtn", t.waBtn);
+      setText("uiPdfBtn", t.pdfBtn);
+      setText("uiSaveBtn", t.saveBtn);
+      setText("uiCopyBtn", t.copyBtn);
+      document.getElementById("uiFooterPromo").innerHTML = t.footerPromo;
+
+      setText("uiMobDetails", t.mobDetails);
+      setText("uiMobWa", t.mobWa);
+      setText("uiPdfModalTitle", t.pdfModalTitle);
+      setText("uiSavedModalTitle", t.savedModalTitle);
+      setText("uiClosePdf", t.closeBtn);
+      setText("uiCloseSaved", t.closeBtn);
+      setText("uiPdfWaBtn", t.pdfWaBtn);
+      setText("uiPrintBtn", t.printBtn);
+    }
+
+    /* =========================================================================
+       RENDER SELECTORS
+    ========================================================================= */
+    function formatMoney(inrAmount) {
+      if (state.currency === "USD") {
+        const usd = Math.max(1, Math.round(inrAmount / USD_RATE));
+        return "$" + usd.toLocaleString("en-US");
+      }
+      return "₹" + Math.round(inrAmount).toLocaleString("en-IN");
+    }
+
+    function checkSVG() {
+      return `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>`;
+    }
+
+    function renderSelectors() {
+      const t = L();
+
+      // 1. Project Types
+      document.getElementById("projectTypesGrid").innerHTML = PROJECT_TYPES.map((p) => {
+        const selected = state.projectType === p.id;
+        const txt = t.types[p.id];
+        return `
+          <button type="button" class="select-card radio-card ${selected ? "selected" : ""}" onclick="selectProjectType('${p.id}')">
+            <div class="card-top-row">
+              <div class="card-icon">${p.icon}</div>
+              <div class="check-indicator">${checkSVG()}</div>
+            </div>
+            <div class="card-title">${txt.name}</div>
+            <div class="card-sub">${txt.desc}</div>
+            <div class="card-meta">
+              <span>${t.fromWord} ${formatMoney(p.baseINR)}</span>
+              <span class="card-days">~${p.baseDays} ${t.daysShort}</span>
+            </div>
+          </button>
+        `;
+      }).join("");
+
+      // 2. Pages Slider
+      document.getElementById("pagesSlider").value = state.pages;
+      document.getElementById("pagesValueLabel").textContent = `${state.pages} ${state.pages === 1 ? t.pageWord : t.pagesWord}`;
+
+      // Design Tiers
+      document.getElementById("designTiersGrid").innerHTML = DESIGN_TIERS.map((d) => {
+        const selected = state.designTier === d.id;
+        const txt = t.tiers[d.id];
+        const badge = d.multiplier === 1 ? t.includedWord : `${d.multiplier}x`;
+        return `
+          <button type="button" class="select-card radio-card ${selected ? "selected" : ""}" onclick="selectDesignTier('${d.id}')">
+            <div class="card-top-row">
+              <div class="card-title">${txt.name}</div>
+              <div class="check-indicator">${checkSVG()}</div>
+            </div>
+            <div class="card-sub">${txt.desc}</div>
+            <div class="card-meta">
+              <span>${badge}</span>
+              <span class="card-days">${d.extraDays ? `+${d.extraDays} ${t.daysShort}` : t.standardWord}</span>
+            </div>
+          </button>
+        `;
+      }).join("");
+
+      // 3. Features
+      document.getElementById("featuresGrid").innerHTML = FEATURES.map((f) => {
+        const selected = state.features.includes(f.id);
+        const txt = t.features[f.id];
+        return `
+          <button type="button" class="select-card ${selected ? "selected" : ""}" onclick="toggleFeature('${f.id}')">
+            <div class="card-top-row">
+              <div class="card-icon">${f.icon}</div>
+              <div class="check-indicator">${checkSVG()}</div>
+            </div>
+            <div class="card-title">${txt.name}</div>
+            <div class="card-sub">${txt.desc}</div>
+            <div class="card-meta">
+              <span>+${formatMoney(f.priceINR)}</span>
+              <span class="card-days">+${f.days} ${t.daysShort}</span>
+            </div>
+          </button>
+        `;
+      }).join("");
+
+      // 4. Speed
+      document.getElementById("speedGrid").innerHTML = SPEEDS.map((s) => {
+        const selected = state.speed === s.id;
+        const txt = t.speeds[s.id];
+        return `
+          <button type="button" class="select-card radio-card ${selected ? "selected" : ""}" onclick="selectSpeed('${s.id}')">
+            <div class="card-top-row">
+              <div class="card-title">${txt.name}</div>
+              <div class="check-indicator">${checkSVG()}</div>
+            </div>
+            <div class="card-sub">${txt.desc}</div>
+            <div class="card-meta"><span>${txt.tag}</span></div>
+          </button>
+        `;
+      }).join("");
+
+      // Support
+      document.getElementById("supportGrid").innerHTML = SUPPORTS.map((s) => {
+        const selected = state.support === s.id;
+        const txt = t.supports[s.id];
+        return `
+          <button type="button" class="select-card radio-card ${selected ? "selected" : ""}" onclick="selectSupport('${s.id}')">
+            <div class="card-top-row">
+              <div class="card-title">${txt.name}</div>
+              <div class="check-indicator">${checkSVG()}</div>
+            </div>
+            <div class="card-sub">${txt.desc}</div>
+            <div class="card-meta"><span>${s.priceINR === 0 ? t.freeWord : "+" + formatMoney(s.priceINR)}</span></div>
+          </button>
+        `;
+      }).join("");
+
+      // Sync Client Inputs
+      document.getElementById("clientName").value = state.client.name;
+      document.getElementById("clientCompany").value = state.client.company;
+      document.getElementById("clientPhone").value = state.client.phone;
+      document.getElementById("clientEmail").value = state.client.email;
+      document.getElementById("clientNotes").value = state.client.notes;
+    }
+
+    /* =========================================================================
+       PRICING & TIMELINE ENGINE
+    ========================================================================= */
+    function computeEstimate() {
+      const t = L();
+      const pType = PROJECT_TYPES.find((p) => p.id === state.projectType);
+      const dTier = DESIGN_TIERS.find((d) => d.id === state.designTier);
+      const speedObj = SPEEDS.find((s) => s.id === state.speed);
+      const supportObj = SUPPORTS.find((s) => s.id === state.support);
+
+      const extraPages = Math.max(0, state.pages - 1);
+      const pagesCost = extraPages * pType.perPageINR;
+      const coreBuild = pType.baseINR + pagesCost;
+      const designUpgrade = Math.round(coreBuild * (dTier.multiplier - 1));
+
+      const selectedFeatures = FEATURES.filter((f) => state.features.includes(f.id));
+      const featuresCost = selectedFeatures.reduce((sum, f) => sum + f.priceINR, 0);
+      const featuresDays = selectedFeatures.reduce((sum, f) => sum + f.days, 0);
+
+      const preSpeedSubtotal = coreBuild + designUpgrade + featuresCost;
+      const speedAdjustment = Math.round(preSpeedSubtotal * speedObj.priceFactor);
+      const supportCost = supportObj.priceINR;
+
+      const subtotalBeforePromo = preSpeedSubtotal + speedAdjustment + supportCost;
+      let promoDiscount = 0;
+      if (state.promoCode && PROMO_CODES[state.promoCode]) {
+        promoDiscount = Math.round(subtotalBeforePromo * (PROMO_CODES[state.promoCode].percent / 100));
+      }
+
+      const grandTotal = Math.max(0, subtotalBeforePromo - promoDiscount);
+
+      const rawDays = pType.baseDays + Math.ceil(extraPages * 0.5) + dTier.extraDays + Math.ceil(featuresDays * 0.6);
+      const totalDays = Math.max(2, Math.round(rawDays * speedObj.timeFactor));
+
+      const eta = new Date();
+      eta.setDate(eta.getDate() + totalDays);
+      const etaFormatted = eta.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
+
+      const lines = [
+        { label: t.types[pType.id].name, sub: t.types[pType.id].desc, amount: pType.baseINR }
+      ];
+      if (extraPages > 0) {
+        lines.push({
+          label: `${state.pages} ${t.pagesWord}`,
+          sub: `+${extraPages} ${t.pagesWord}`,
+          amount: pagesCost
+        });
+      }
+      if (designUpgrade > 0) {
+        lines.push({
+          label: t.tiers[dTier.id].name,
+          sub: `${dTier.multiplier}x`,
+          amount: designUpgrade
+        });
+      }
+      selectedFeatures.forEach((f) => {
+        lines.push({ label: t.features[f.id].name, sub: t.features[f.id].desc, amount: f.priceINR });
+      });
+      if (speedAdjustment !== 0) {
+        lines.push({
+          label: t.speeds[speedObj.id].name,
+          sub: t.speeds[speedObj.id].desc,
+          amount: speedAdjustment,
+          isDiscount: speedAdjustment < 0
+        });
+      }
+      if (supportCost > 0) {
+        lines.push({ label: t.supports[supportObj.id].name, sub: t.supports[supportObj.id].desc, amount: supportCost });
+      }
+      if (promoDiscount > 0) {
+        lines.push({
+          label: `Promo: ${state.promoCode}`,
+          sub: PROMO_CODES[state.promoCode].label,
+          amount: -promoDiscount,
+          isDiscount: true
+        });
+      }
+
+      const ms1 = Math.round(grandTotal * 0.4);
+      const ms2 = Math.round(grandTotal * 0.3);
+      const ms3 = grandTotal - ms1 - ms2;
+
+      return { pType, dTier, speedObj, supportObj, selectedFeatures, lines, grandTotal, totalDays, etaFormatted, ms1, ms2, ms3 };
+    }
+
+    function recalculate(instant = false) {
+      const t = L();
+      const est = computeEstimate();
+
+      if (animFrame) cancelAnimationFrame(animFrame);
+      if (instant) {
+        displayedTotalINR = est.grandTotal;
+        updatePriceDOM(est.grandTotal);
+      } else {
+        const startVal = displayedTotalINR;
+        const diff = est.grandTotal - startVal;
+        const duration = 240;
+        const startTime = performance.now();
+
+        function step(now) {
+          const progress = Math.min(1, (now - startTime) / duration);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          displayedTotalINR = startVal + diff * eased;
+          updatePriceDOM(displayedTotalINR);
+          if (progress < 1) animFrame = requestAnimationFrame(step);
+          else {
+            displayedTotalINR = est.grandTotal;
+            updatePriceDOM(est.grandTotal);
+          }
+        }
+        animFrame = requestAnimationFrame(step);
+      }
+
+      document.getElementById("timelineDisplay").textContent = `${t.estDelivery}: ${est.totalDays} ${t.daysWord}`;
+      document.getElementById("etaDateDisplay").textContent = `${t.targetWord}: ${est.etaFormatted}`;
+      document.getElementById("mobileTimelineLabel").textContent = `~${est.totalDays} ${t.daysWord} · ${t.mobTotal}`;
+
+      document.getElementById("ms1Val").textContent = formatMoney(est.ms1);
+      document.getElementById("ms2Val").textContent = formatMoney(est.ms2);
+      document.getElementById("ms3Val").textContent = formatMoney(est.ms3);
+
+      document.getElementById("summaryLineItems").innerHTML = est.lines.map((item) => {
+        const sign = item.amount < 0 ? "-" : "";
+        return `
+          <div class="line-item">
+            <div class="line-name"><strong>${item.label}</strong></div>
+            <div class="line-price ${item.isDiscount ? "discount" : ""}">${sign}${formatMoney(Math.abs(item.amount))}</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function updatePriceDOM(valINR) {
+      const formatted = formatMoney(valINR);
+      document.getElementById("liveTotalDisplay").textContent = formatted;
+      document.getElementById("mobileTotalDisplay").textContent = formatted;
+    }
+
+    /* =========================================================================
+       INTERACTION HANDLERS
+    ========================================================================= */
+    function selectProjectType(id) {
+      const found = PROJECT_TYPES.find((p) => p.id === id);
+      state.projectType = id;
+      state.pages = found.defaultPages;
+      renderSelectors();
+      recalculate();
+    }
+
+    function updatePages(val) {
+      const t = L();
+      state.pages = parseInt(val, 10);
+      document.getElementById("pagesValueLabel").textContent = `${state.pages} ${state.pages === 1 ? t.pageWord : t.pagesWord}`;
+      recalculate();
+    }
+
+    function selectDesignTier(id) {
+      state.designTier = id;
+      renderSelectors();
+      recalculate();
+    }
+
+    function toggleFeature(id) {
+      if (state.features.includes(id)) state.features = state.features.filter((f) => f !== id);
+      else state.features.push(id);
+      renderSelectors();
+      recalculate();
+    }
+
+    function selectSpeed(id) {
+      state.speed = id;
+      renderSelectors();
+      recalculate();
+    }
+
+    function selectSupport(id) {
+      state.support = id;
+      renderSelectors();
+      recalculate();
+    }
+
+    function setCurrency(curr) {
+      state.currency = curr;
+      document.getElementById("currINR").classList.toggle("active", curr === "INR");
+      document.getElementById("currUSD").classList.toggle("active", curr === "USD");
+      renderSelectors();
+      recalculate(true);
+    }
+
+    function syncClientFields() {
+      state.client = {
+        name: document.getElementById("clientName").value.trim(),
+        company: document.getElementById("clientCompany").value.trim(),
+        phone: document.getElementById("clientPhone").value.trim(),
+        email: document.getElementById("clientEmail").value.trim(),
+        notes: document.getElementById("clientNotes").value.trim()
+      };
+    }
+
+    function applyPromo() {
+      const t = L();
+      const code = document.getElementById("promoInput").value.trim().toUpperCase();
+      const msgEl = document.getElementById("promoMsg");
+
+      if (!code) {
+        state.promoCode = null;
+        msgEl.textContent = "";
+        recalculate();
+        return;
+      }
+
+      if (PROMO_CODES[code]) {
+        state.promoCode = code;
+        msgEl.className = "promo-msg ok";
+        msgEl.textContent = `${t.promoOk} ${code} (${PROMO_CODES[code].label})`;
+        recalculate();
+        showToast(`${t.promoOk} ${code}`);
+      } else {
+        state.promoCode = null;
+        msgEl.className = "promo-msg err";
+        msgEl.textContent = t.promoErr;
+        recalculate();
+      }
+    }
+
+    function applyPreset(preset) {
+      if (preset === "portfolio") {
+        state.projectType = "landing";
+        state.pages = 1;
+        state.designTier = "custom";
+        state.features = ["whatsapp", "contact_map"];
+        state.speed = "standard";
+        state.support = "none";
+      } else if (preset === "shop") {
+        state.projectType = "business";
+        state.pages = 4;
+        state.designTier = "clean";
+        state.features = ["whatsapp", "contact_map", "seo"];
+        state.speed = "standard";
+        state.support = "none";
+      } else if (preset === "store") {
+        state.projectType = "ecommerce";
+        state.pages = 6;
+        state.designTier = "custom";
+        state.features = ["whatsapp", "catalog", "pdf_slip"];
+        state.speed = "standard";
+        state.support = "month1";
+      }
+      renderSelectors();
+      recalculate();
+      showToast(L().toastPreset);
+    }
+
+    function resetConfig() {
+      state.projectType = "landing";
+      state.pages = 1;
+      state.designTier = "clean";
+      state.features = [];
+      state.speed = "standard";
+      state.support = "none";
+      state.promoCode = null;
+      document.getElementById("promoInput").value = "";
+      document.getElementById("promoMsg").textContent = "";
+      renderSelectors();
+      recalculate();
+      showToast(L().toastReset);
+    }
+
+    function scrollToSummary() {
+      document.getElementById("summaryPanel").scrollIntoView({ behavior: "smooth" });
+    }
+
+    /* =========================================================================
+       PDF ESTIMATE GENERATOR
+    ========================================================================= */
+    function openProposalModal() {
+      syncClientFields();
+      const t = L();
+      const est = computeEstimate();
+      const today = new Date();
+      const validUntil = new Date();
+      validUntil.setDate(today.getDate() + 14);
+
+      const quoteId = "SB-" + today.getFullYear() + "-" + String(Math.floor(1000 + Math.random() * 9000));
+      const fmtDate = (d) => d.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
+
+      const rowsHTML = est.lines.map((item) => {
+        const sign = item.amount < 0 ? "-" : "";
+        return `
+          <tr>
+            <td>
+              <strong>${escapeHTML(item.label)}</strong>
+              <div style="font-size:11px;color:#64748b;">${escapeHTML(item.sub)}</div>
+            </td>
+            <td>${sign}${formatMoney(Math.abs(item.amount))}</td>
+          </tr>
+        `;
+      }).join("");
+
+      const clientBlock = `
+        <strong>${escapeHTML(state.client.name || "Client")}</strong><br/>
+        ${state.client.company ? escapeHTML(state.client.company) + "<br/>" : ""}
+        ${state.client.phone ? escapeHTML(state.client.phone) + "<br/>" : ""}
+        ${state.client.email ? escapeHTML(state.client.email) : ""}
+      `;
+
+      document.getElementById("proposalSheetContent").innerHTML = `
+        <div class="prop-header">
+          <div>
+            <div class="prop-agency">${DEV_PROFILE.name}</div>
+            <div style="font-size:12px;color:#64748b;margin-top:2px;">${t.role}</div>
+            <div style="font-size:11px;color:#475569;margin-top:6px;">
+              ${DEV_PROFILE.location} · ${DEV_PROFILE.phoneDisplay}<br/>
+              ${DEV_PROFILE.email}
+            </div>
+          </div>
+          <div class="prop-meta">
+            <strong>PROJECT ESTIMATE</strong><br/>
+            Ref No: ${quoteId}<br/>
+            Date: ${fmtDate(today)}<br/>
+            Valid Till: ${fmtDate(validUntil)}
+          </div>
+        </div>
+
+        <div class="prop-parties">
+          <div>
+            <h4>Prepared For</h4>
+            ${clientBlock}
+          </div>
+          <div>
+            <h4>${t.estDelivery}</h4>
+            <strong>${est.totalDays} ${t.daysWord}</strong><br/>
+            ${t.targetWord}: ${est.etaFormatted}<br/>
+            Hosting: Free GitHub Pages Included
+          </div>
+        </div>
+
+        ${state.client.notes ? `
+          <div style="font-size:12px;background:#f8fafc;border-left:3px solid #2563eb;padding:10px 12px;margin-bottom:14px;">
+            <strong>Notes:</strong> ${escapeHTML(state.client.notes)}
+          </div>
+        ` : ""}
+
+        <table class="prop-table">
+          <thead>
+            <tr>
+              <th>Scope & Deliverables</th>
+              <th>Cost (${state.currency})</th>
+            </tr>
+          </thead>
+          <tbody>${rowsHTML}</tbody>
+        </table>
+
+        <div class="prop-totals">
+          <div class="prop-total-row grand">
+            <span>${t.estCost}</span>
+            <span>${formatMoney(est.grandTotal)}</span>
+          </div>
+        </div>
+
+        <div class="prop-terms">
+          <div>
+            <strong style="color:#0f172a;display:block;margin-bottom:4px;">${t.msTitle}</strong>
+            1. ${t.ms1}: ${formatMoney(est.ms1)}<br/>
+            2. ${t.ms2}: ${formatMoney(est.ms2)}<br/>
+            3. ${t.ms3}: ${formatMoney(est.ms3)}
+          </div>
+          <div>
+            <strong style="color:#0f172a;display:block;margin-bottom:4px;">Included & Terms</strong>
+            • Mobile-friendly responsive code + Free GitHub Pages hosting.<br/>
+            • Includes 2 rounds of free revisions & 15 days post-launch bug fixes.<br/>
+            • Paid domains (.in/.com) or paid APIs are billed separately if needed.
+          </div>
+        </div>
+      `;
+
+      document.getElementById("proposalModal").classList.add("open");
+    }
+
+    /* =========================================================================
+       WHATSAPP & CLIPBOARD (Always clean English summary for easy reading)
+    ========================================================================= */
+    function buildPlainSummary() {
+      syncClientFields();
+      const en = I18N.en;
+      const est = computeEstimate();
+      const featList = est.selectedFeatures.length
+        ? est.selectedFeatures.map((f) => `- ${en.features[f.id].name}`).join("\n")
+        : "- Standard responsive build";
+
+      return [
+        `Hi Subhajit! I would like to build a website project with you.`,
+        ``,
+        `PROJECT REQUEST SUMMARY`,
+        `--------------------------------`,
+        state.client.name ? `Name: ${state.client.name}${state.client.company ? " (" + state.client.company + ")" : ""}` : null,
+        state.client.phone ? `Phone: ${state.client.phone}` : null,
+        `Website Type: ${en.types[est.pType.id].name} (${state.pages} ${state.pages === 1 ? "Page" : "Pages"})`,
+        `Design Style: ${en.tiers[est.dTier.id].name}`,
+        `Delivery Pace: ${en.speeds[est.speedObj.id].name} (~${est.totalDays} Days | Target: ${est.etaFormatted})`,
+        `Support Plan: ${en.supports[est.supportObj.id].name}`,
+        state.promoCode ? `Promo Applied: ${state.promoCode}` : null,
+        ``,
+        `Selected Features:`,
+        featList,
+        ``,
+        `Estimated Budget: ${formatMoney(est.grandTotal)}`,
+        `Payment Split: 40% (${formatMoney(est.ms1)}) / 30% (${formatMoney(est.ms2)}) / 30% (${formatMoney(est.ms3)})`,
+        state.client.notes ? `\nMy Idea / Notes:\n${state.client.notes}` : null
+      ].filter((line) => line !== null).join("\n");
+    }
+
+    function sendWhatsAppQuote() {
+      const text = encodeURIComponent(buildPlainSummary());
+      window.open(`https://wa.me/${DEV_PROFILE.whatsapp}?text=${text}`, "_blank");
+    }
+
+    async function copyQuoteText() {
+      const text = buildPlainSummary();
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(L().toastCopied);
+      } catch {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast(L().toastCopied);
+      }
+    }
+
+    /* =========================================================================
+       SAVED PLANS HISTORY
+    ========================================================================= */
+    function getSavedQuotes() {
+      try {
+        return JSON.parse(localStorage.getItem("subhajit_saved_plans") || "[]");
+      } catch {
+        return [];
+      }
+    }
+
+    function saveCurrentQuote() {
+      syncClientFields();
+      const est = computeEstimate();
+      const list = getSavedQuotes();
+      list.unshift({
+        id: Date.now(),
+        savedAt: new Date().toLocaleDateString("en-IN", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }),
+        title: state.client.company || state.client.name || L().types[est.pType.id].name,
+        totalText: formatMoney(est.grandTotal),
+        days: est.totalDays,
+        snapshot: JSON.parse(JSON.stringify(state))
+      });
+      localStorage.setItem("subhajit_saved_plans", JSON.stringify(list.slice(0, 20)));
+      updateSavedBadge();
+      showToast(L().toastSaved);
+    }
+
+    function updateSavedBadge() {
+      document.getElementById("savedCountBadge").textContent = getSavedQuotes().length;
+    }
+
+    function openHistoryModal() {
+      const t = L();
+      const list = getSavedQuotes();
+      const container = document.getElementById("historyListContainer");
+
+      if (!list.length) {
+        container.innerHTML = `<p style="font-size:13px;color:var(--ink-muted);text-align:center;padding:24px 0;">${t.noSaved}</p>`;
+      } else {
+        container.innerHTML = list.map((q) => `
+          <div class="saved-item">
+            <div class="saved-info">
+              <strong>${escapeHTML(q.title)}</strong>
+              <span>${q.totalText} · ~${q.days} ${t.daysWord} · ${q.savedAt}</span>
+            </div>
+            <div class="saved-actions">
+              <button class="mini-btn" onclick="loadSavedQuote(${q.id})">${t.loadBtn}</button>
+              <button class="mini-btn del" onclick="deleteSavedQuote(${q.id})">${t.delBtn}</button>
+            </div>
+          </div>
+        `).join("");
+      }
+
+      document.getElementById("historyModal").classList.add("open");
+    }
+
+    function loadSavedQuote(id) {
+      const found = getSavedQuotes().find((q) => q.id === id);
+      if (!found) return;
+      state = JSON.parse(JSON.stringify(found.snapshot));
+      document.getElementById("currINR").classList.toggle("active", state.currency === "INR");
+      document.getElementById("currUSD").classList.toggle("active", state.currency === "USD");
+      document.getElementById("promoInput").value = state.promoCode || "";
+      renderSelectors();
+      recalculate();
+      closeModal("historyModal");
+      showToast(L().toastLoaded);
+    }
+
+    function deleteSavedQuote(id) {
+      const list = getSavedQuotes().filter((q) => q.id !== id);
+      localStorage.setItem("subhajit_saved_plans", JSON.stringify(list));
+      updateSavedBadge();
+      openHistoryModal();
+    }
+
+    /* =========================================================================
+       UTILITIES
+    ========================================================================= */
+    function closeModal(id) {
+      document.getElementById(id).classList.remove("open");
+    }
+
+    function closeOnBackdrop(e, id) {
+      if (e.target.id === id) closeModal(id);
+    }
+
+    function escapeHTML(str) {
+      return String(str).replace(/[&<>"']/g, (m) => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[m]));
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2400);
+    }
+
+    // Boot
+    updateSavedBadge();
+    setLanguage(currentLang, true);
+  </script>
+</body>
+</html>
